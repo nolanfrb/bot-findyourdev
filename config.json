@@ -1,0 +1,38 @@
+{
+  "ServerId": "952233606187728976",
+  "developersId": ["727893929575448626"],
+  "threadChannelId": "952235685576835134",
+  "callCategoryId": "952235666824110080",
+  "reportChannelId": "1031337015482003478",
+  "contributorRoleId": "1317943950736101457",
+  "clientId": "1166368475736969246",
+  "whitelist": {
+    "727893929575448626": true
+  },
+  "allowedDomains": ["findyourdev.fr", "217.160.0.112", "109.234.166.62"],
+  "blacklistedWords": [
+    "crypto",
+    "btc",
+    "bitcoin",
+    "eth",
+    "ethereum",
+    "ltc",
+    "litecoin",
+    "doge",
+    "dogecoin",
+    "xrp",
+    "paypl",
+    "ppl",
+    "paypal",
+    "https://paypal.me/",
+    "paypal.me",
+    "p a y p a l . m e",
+    "p a y p a l . m e /",
+    "p a y p a l",
+    "pa y p a l",
+    "p ay p al",
+    "hack",
+    "hacks",
+    "hacking"
+  ]
+}
